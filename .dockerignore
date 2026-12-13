@@ -1,0 +1,9 @@
+**
+!pyproject.toml
+!LICENSE
+!codigo/
+!api/
+!aplicacao/
+!configuracoes/
+**/__pycache__/
+**/*.pyc

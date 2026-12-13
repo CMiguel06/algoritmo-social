@@ -1,0 +1,5074 @@
+{
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "sistema": "Windows",
+  "rede": "3.6.1",
+  "amostra": "9f5579e206391ac2b993ab22c30c36cccd0d51c79945b9a635468b5da52f8e63",
+  "robustez": {
+    "base": {
+      "IRA": {
+        "n": 7,
+        "media": 0.2857142857142857
+      },
+      "ISF": {
+        "n": 6,
+        "media": 0.75
+      },
+      "IPD": {
+        "n": 1,
+        "media": 0.6819124692901408
+      },
+      "IDA": {
+        "n": 1,
+        "media": 0.7080614832821801
+      },
+      "ICD": {
+        "n": 1,
+        "media": 0.5
+      },
+      "ITD": {
+        "n": 12,
+        "media": 0.027777777777777776
+      },
+      "IED": {
+        "n": 1,
+        "media": 0.06060606060606061
+      },
+      "ICL": {
+        "n": 12,
+        "media": 0.7193426938368036
+      },
+      "ICC": {
+        "n": 1,
+        "media": 0.18629274883049546
+      },
+      "IPA": {
+        "n": 1,
+        "media": 0.24181452360856692
+      }
+    },
+    "maiúsculas": {
+      "IRA": {
+        "n": 7,
+        "media": 0.2857142857142857
+      },
+      "ISF": {
+        "n": 6,
+        "media": 0.75
+      },
+      "IPD": {
+        "n": 1,
+        "media": 0.6819124692901408
+      },
+      "IDA": {
+        "n": 1,
+        "media": 0.7080614832821801
+      },
+      "ICD": {
+        "n": 1,
+        "media": 0.5
+      },
+      "ITD": {
+        "n": 12,
+        "media": 0.027777777777777776
+      },
+      "IED": {
+        "n": 1,
+        "media": 0.06060606060606061
+      },
+      "ICL": {
+        "n": 12,
+        "media": 0.7193426938368036
+      },
+      "ICC": {
+        "n": 1,
+        "media": 0.18629274883049546
+      },
+      "IPA": {
+        "n": 1,
+        "media": 0.24181452360856692
+      }
+    },
+    "frequência": {
+      "IRA": {
+        "n": 7,
+        "media": 0.2857142857142857
+      },
+      "ISF": {
+        "n": 6,
+        "media": 0.75
+      },
+      "IPD": {
+        "n": 1,
+        "media": 0.6767821600318552
+      },
+      "IDA": {
+        "n": 1,
+        "media": 0.7018126864838548
+      },
+      "ICD": {
+        "n": 1,
+        "media": 0.5
+      },
+      "ITD": {
+        "n": 12,
+        "media": 0.027777777777777776
+      },
+      "IED": {
+        "n": 1,
+        "media": 0.06060606060606061
+      },
+      "ICL": {
+        "n": 12,
+        "media": 0.7193426938368036
+      },
+      "ICC": {
+        "n": 1,
+        "media": 0.20226258028061622
+      },
+      "IPA": {
+        "n": 1,
+        "media": 0.24667504093446457
+      }
+    },
+    "geométrica": {
+      "IRA": {
+        "n": 7,
+        "media": 0.0
+      },
+      "ISF": {
+        "n": 6,
+        "media": 0.75
+      },
+      "IPD": {
+        "n": 1,
+        "media": 0.6414146200434813
+      },
+      "IDA": {
+        "n": 1,
+        "media": 0.6893807935690721
+      },
+      "ICD": {
+        "n": 1,
+        "media": 0.5
+      },
+      "ITD": {
+        "n": 12,
+        "media": 0.0
+      },
+      "IED": {
+        "n": 1,
+        "media": 0.0
+      },
+      "ICL": {
+        "n": 12,
+        "media": 0.5511591154545262
+      },
+      "ICC": {
+        "n": 1,
+        "media": 0.1777001900300153
+      },
+      "IPA": {
+        "n": 1,
+        "media": 0.2035179571940233
+      }
+    }
+  },
+  "associacoes": {
+    "n": 7,
+    "IRA_ICL": -0.39242764932139007,
+    "intensidade_respostas": -0.31909295994661596,
+    "intensidade_ITD": -0.19432508268938872
+  },
+  "custo": [
+    {
+      "n": 4,
+      "ms": 17.28,
+      "bytes_python": 36860
+    },
+    {
+      "n": 12,
+      "ms": 14.26,
+      "bytes_python": 104275
+    },
+    {
+      "n": 30,
+      "ms": 54.14,
+      "bytes_python": 343283
+    },
+    {
+      "n": 60,
+      "ms": 166.12,
+      "bytes_python": 945933
+    },
+    {
+      "n": 100,
+      "ms": 439.75,
+      "bytes_python": 2163373
+    }
+  ],
+  "classificacao": {
+    "corpus": "completo",
+    "semente": 42,
+    "amostra": "e9345f82026b2cfb470a4c6103fb7214bfba0b68f1e3ae61fb85efc44fdc5aa2",
+    "n": 36,
+    "versão": "1.9.0",
+    "resultados": [
+      {
+        "modelo": "Léxico",
+        "ms": 38.05,
+        "matriz": [
+          [
+            18,
+            0
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "exatidão": 0.8333333333333334,
+        "precisão": 1.0,
+        "sensibilidade": 0.6666666666666666,
+        "especificidade": 1.0,
+        "F1": 0.8,
+        "macro_F1": 0.8285714285714285,
+        "Matthews": 0.7071067811865475
+      },
+      {
+        "modelo": "Regressão logística",
+        "ms": 30.26,
+        "matriz": [
+          [
+            14,
+            4
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "exatidão": 0.6944444444444444,
+        "precisão": 0.7333333333333333,
+        "sensibilidade": 0.6111111111111112,
+        "especificidade": 0.7777777777777778,
+        "F1": 0.6666666666666666,
+        "macro_F1": 0.6923076923076923,
+        "Matthews": 0.3944053188733077
+      },
+      {
+        "modelo": "Bayes multinomial",
+        "ms": 23.04,
+        "matriz": [
+          [
+            13,
+            5
+          ],
+          [
+            6,
+            12
+          ]
+        ],
+        "exatidão": 0.6944444444444444,
+        "precisão": 0.7058823529411765,
+        "sensibilidade": 0.6666666666666666,
+        "especificidade": 0.7222222222222222,
+        "F1": 0.6857142857142857,
+        "macro_F1": 0.6942084942084943,
+        "Matthews": 0.38949041885226005
+      },
+      {
+        "modelo": "Vetores de suporte",
+        "ms": 21.38,
+        "matriz": [
+          [
+            14,
+            4
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "exatidão": 0.75,
+        "precisão": 0.7647058823529411,
+        "sensibilidade": 0.7222222222222222,
+        "especificidade": 0.7777777777777778,
+        "F1": 0.7428571428571429,
+        "macro_F1": 0.7498069498069498,
+        "Matthews": 0.5007733956671915
+      },
+      {
+        "modelo": "Floresta aleatória",
+        "ms": 218.69,
+        "matriz": [
+          [
+            16,
+            2
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "exatidão": 0.75,
+        "precisão": 0.8461538461538461,
+        "sensibilidade": 0.6111111111111112,
+        "especificidade": 0.8888888888888888,
+        "F1": 0.7096774193548387,
+        "macro_F1": 0.7450826121164438,
+        "Matthews": 0.5204834387696162
+      },
+      {
+        "modelo": "Reforço de gradiente",
+        "ms": 177.18,
+        "matriz": [
+          [
+            14,
+            4
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "exatidão": 0.75,
+        "precisão": 0.7647058823529411,
+        "sensibilidade": 0.7222222222222222,
+        "especificidade": 0.7777777777777778,
+        "F1": 0.7428571428571429,
+        "macro_F1": 0.7498069498069498,
+        "Matthews": 0.5007733956671915
+      }
+    ],
+    "aviso": "Ataque verbal sintético. Rótulos de construção, sem validação externa. Cada bloco fica de fora uma vez. Linhas reais e colunas previstas na ordem ausência, presença."
+  },
+  "simulacao": {
+    "node": "v24.14.0",
+    "grelha": [
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.15,
+          "homofilia": 0,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.3931764261280333,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.016649135508968183
+          },
+          {
+            "semente": 43,
+            "valor": 0.34709292370440326,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006034467416791811
+          },
+          {
+            "semente": 44,
+            "valor": 0.38512582082656655,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01158177151872486
+          },
+          {
+            "semente": 45,
+            "valor": 0.3877812931771675,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011123235206912052
+          },
+          {
+            "semente": 46,
+            "valor": 0.46234552230293036,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0069493337074401085
+          },
+          {
+            "semente": 47,
+            "valor": 0.39277875712550603,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0067104028536015825
+          },
+          {
+            "semente": 48,
+            "valor": 0.37577427052955503,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.004813678162374657
+          },
+          {
+            "semente": 49,
+            "valor": 0.396851562346347,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006870687901224359
+          },
+          {
+            "semente": 50,
+            "valor": 0.3379379123232866,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007367455936555634
+          },
+          {
+            "semente": 51,
+            "valor": 0.3523455319275872,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0034998230967975275
+          },
+          {
+            "semente": 52,
+            "valor": 0.4191679919123287,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01481335585181609
+          },
+          {
+            "semente": 53,
+            "valor": 0.3668747087618428,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01028874915938005
+          },
+          {
+            "semente": 54,
+            "valor": 0.38683407023721084,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007165662099804515
+          },
+          {
+            "semente": 55,
+            "valor": 0.4052604433005954,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.004750377971888486
+          },
+          {
+            "semente": 56,
+            "valor": 0.36142064285685926,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0048943199012553285
+          },
+          {
+            "semente": 57,
+            "valor": 0.34795909782358037,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00854276012877453
+          },
+          {
+            "semente": 58,
+            "valor": 0.37665579752150613,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.010806803447236613
+          },
+          {
+            "semente": 59,
+            "valor": 0.4279853351398375,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00927552101022655
+          },
+          {
+            "semente": 60,
+            "valor": 0.40360891734635596,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011022409130656552
+          },
+          {
+            "semente": 61,
+            "valor": 0.40237940659271765,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007948499072616855
+          },
+          {
+            "semente": 62,
+            "valor": 0.4196724579964475,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00845532092205914
+          },
+          {
+            "semente": 63,
+            "valor": 0.37952327174394496,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.004453487366051556
+          },
+          {
+            "semente": 64,
+            "valor": 0.37418957940167774,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009723570343460608
+          },
+          {
+            "semente": 65,
+            "valor": 0.40440591702685913,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.012266403462750208
+          },
+          {
+            "semente": 66,
+            "valor": 0.3831595661535445,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011018845994691273
+          },
+          {
+            "semente": 67,
+            "valor": 0.36233889612612324,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.013539503368097616
+          },
+          {
+            "semente": 68,
+            "valor": 0.3938679879203859,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009074603158052086
+          },
+          {
+            "semente": 69,
+            "valor": 0.3648835957195,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00553237582146493
+          },
+          {
+            "semente": 70,
+            "valor": 0.44042578608574035,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007001823658327466
+          },
+          {
+            "semente": 71,
+            "valor": 0.44584527823999565,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.016563204981842605
+          }
+        ],
+        "media": 0.3899222922766145,
+        "intervalo": [
+          0.37981403808475966,
+          0.4003872638680411
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.5,
+          "homofilia": 0,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.9986887650976238,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0.12112760840303594
+          },
+          {
+            "semente": 43,
+            "valor": 0.9990812709783199,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0.13038078299249567
+          },
+          {
+            "semente": 44,
+            "valor": 0.998468647679274,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 0.10245606541477215
+          },
+          {
+            "semente": 45,
+            "valor": 0.9975326409086855,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.12184802542129547
+          },
+          {
+            "semente": 46,
+            "valor": 0.9983173043005797,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.14008432546131688
+          },
+          {
+            "semente": 47,
+            "valor": 0.9964472818701887,
+            "consenso": 12,
+            "estabilidade": false,
+            "salto": 0.1357638535245338
+          },
+          {
+            "semente": 48,
+            "valor": 0.9961587381660136,
+            "consenso": 39,
+            "estabilidade": false,
+            "salto": 0.096429482384908
+          },
+          {
+            "semente": 49,
+            "valor": 0.9938944588602033,
+            "consenso": 12,
+            "estabilidade": false,
+            "salto": 0.1118104513899486
+          },
+          {
+            "semente": 50,
+            "valor": 0.8953586545122089,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.11319539953337743
+          },
+          {
+            "semente": 51,
+            "valor": 0.9982698533203693,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 0.09643718724276229
+          },
+          {
+            "semente": 52,
+            "valor": 0.9940594872135241,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 0.16280911995527636
+          },
+          {
+            "semente": 53,
+            "valor": 0.9894502982964567,
+            "consenso": 30,
+            "estabilidade": false,
+            "salto": 0.12922903166537036
+          },
+          {
+            "semente": 54,
+            "valor": 0.9970786174212046,
+            "consenso": 20,
+            "estabilidade": false,
+            "salto": 0.14747584362316257
+          },
+          {
+            "semente": 55,
+            "valor": 0.9977046481138625,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.09494566084213318
+          },
+          {
+            "semente": 56,
+            "valor": 0.997046373262463,
+            "consenso": 44,
+            "estabilidade": false,
+            "salto": 0.12343715538800315
+          },
+          {
+            "semente": 57,
+            "valor": 0.9983357058938267,
+            "consenso": 20,
+            "estabilidade": false,
+            "salto": 0.09949543546354778
+          },
+          {
+            "semente": 58,
+            "valor": 0.9929524290738586,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 0.1370369951179754
+          },
+          {
+            "semente": 59,
+            "valor": 0.9983459808364626,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.13310705018200508
+          },
+          {
+            "semente": 60,
+            "valor": 0.9983280145981883,
+            "consenso": 20,
+            "estabilidade": false,
+            "salto": 0.09113007033676002
+          },
+          {
+            "semente": 61,
+            "valor": 0.9940012977509634,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 0.12139774779045087
+          },
+          {
+            "semente": 62,
+            "valor": 0.8778735269052378,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.12169558512172474
+          },
+          {
+            "semente": 63,
+            "valor": 0.8909575690840024,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.16903983824572733
+          },
+          {
+            "semente": 64,
+            "valor": 0.8368467358743625,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.10234255465989872
+          },
+          {
+            "semente": 65,
+            "valor": 0.8864353422955574,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.14928631521672264
+          },
+          {
+            "semente": 66,
+            "valor": 0.9984127755035525,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 0.1309020103751628
+          },
+          {
+            "semente": 67,
+            "valor": 0.9985066389932843,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 0.12531651841327418
+          },
+          {
+            "semente": 68,
+            "valor": 0.9938517730375885,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 0.11067190395155346
+          },
+          {
+            "semente": 69,
+            "valor": 0.9970540634249461,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 0.12289013760795353
+          },
+          {
+            "semente": 70,
+            "valor": 0.9932082963986915,
+            "consenso": 45,
+            "estabilidade": false,
+            "salto": 0.10915755514703596
+          },
+          {
+            "semente": 71,
+            "valor": 0.9985592022121997,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0.10058704945848596
+          }
+        ],
+        "media": 0.9767075463961233,
+        "intervalo": [
+          0.9585595720026402,
+          0.9915340024584641
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.95,
+          "homofilia": 0,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.9986082259233696,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0.23698348959730542
+          },
+          {
+            "semente": 43,
+            "valor": 0.9995070701294431,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0.26628855283961117
+          },
+          {
+            "semente": 44,
+            "valor": 0.997589932118544,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0.24196505278470448
+          },
+          {
+            "semente": 45,
+            "valor": 0.997865252469375,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.24151705105325738
+          },
+          {
+            "semente": 46,
+            "valor": 0.9980818613624215,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0.22061333423136797
+          },
+          {
+            "semente": 47,
+            "valor": 0.9987813216626982,
+            "consenso": 11,
+            "estabilidade": false,
+            "salto": 0.18251490685330185
+          },
+          {
+            "semente": 48,
+            "valor": 0.9982882660675592,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0.23294607218602725
+          },
+          {
+            "semente": 49,
+            "valor": 0.9954344800831614,
+            "consenso": 9,
+            "estabilidade": false,
+            "salto": 0.2835834027356636
+          },
+          {
+            "semente": 50,
+            "valor": 0.9932512791675574,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 0.22240609431307012
+          },
+          {
+            "semente": 51,
+            "valor": 0.9983897814580157,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.21538706520714168
+          },
+          {
+            "semente": 52,
+            "valor": 0.9938955086092989,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 0.2652167269170842
+          },
+          {
+            "semente": 53,
+            "valor": 0.9913711864561779,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0.23813736803770913
+          },
+          {
+            "semente": 54,
+            "valor": 0.9948156701402731,
+            "consenso": 24,
+            "estabilidade": false,
+            "salto": 0.24013363880929106
+          },
+          {
+            "semente": 55,
+            "valor": 0.9966424267025747,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.18731351578178013
+          },
+          {
+            "semente": 56,
+            "valor": 0.9973916636306959,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 0.2793076711362148
+          },
+          {
+            "semente": 57,
+            "valor": 0.9985282238955709,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.1980634590689524
+          },
+          {
+            "semente": 58,
+            "valor": 0.98967367393862,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 0.24831919479032716
+          },
+          {
+            "semente": 59,
+            "valor": 0.998848564811859,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 0.2528688420097188
+          },
+          {
+            "semente": 60,
+            "valor": 0.9965326520413876,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.20976006005038117
+          },
+          {
+            "semente": 61,
+            "valor": 0.992000580637223,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 0.22578848534942886
+          },
+          {
+            "semente": 62,
+            "valor": 0.9980545363309341,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0.25607050939208287
+          },
+          {
+            "semente": 63,
+            "valor": 0.9974947408009267,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0.2696023683914046
+          },
+          {
+            "semente": 64,
+            "valor": 0.9963185668673394,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 0.21970854765724623
+          },
+          {
+            "semente": 65,
+            "valor": 0.9994656857715607,
+            "consenso": 12,
+            "estabilidade": false,
+            "salto": 0.2459450981911726
+          },
+          {
+            "semente": 66,
+            "valor": 0.9977456012842584,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0.2424779759987551
+          },
+          {
+            "semente": 67,
+            "valor": 0.9991110849857187,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 0.2670488620581698
+          },
+          {
+            "semente": 68,
+            "valor": 0.9965498944827833,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 0.20744653685688375
+          },
+          {
+            "semente": 69,
+            "valor": 0.9979561408547182,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0.222320205941124
+          },
+          {
+            "semente": 70,
+            "valor": 0.9981938453550031,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0.16836736214027148
+          },
+          {
+            "semente": 71,
+            "valor": 0.9992349380629334,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0.20076967138092994
+          }
+        ],
+        "media": 0.9968540885367335,
+        "intervalo": [
+          0.9959803155535845,
+          0.9976899194203077
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.15,
+          "homofilia": 0.5,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.3109715972381072,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0005161186493837233
+          },
+          {
+            "semente": 43,
+            "valor": 0.3044181230439029,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0038392419966514213
+          },
+          {
+            "semente": 44,
+            "valor": 0.33711540852336974,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006825768844397784
+          },
+          {
+            "semente": 45,
+            "valor": 0.32483288805056576,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003266593588779787
+          },
+          {
+            "semente": 46,
+            "valor": 0.3447147426311642,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.004147519673212585
+          },
+          {
+            "semente": 47,
+            "valor": 0.3013791843352972,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00629358921773171
+          },
+          {
+            "semente": 48,
+            "valor": 0.3443400110259963,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00800391783748533
+          },
+          {
+            "semente": 49,
+            "valor": 0.3499716398659213,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005532354813478357
+          },
+          {
+            "semente": 50,
+            "valor": 0.31363976846532815,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007202956717809683
+          },
+          {
+            "semente": 51,
+            "valor": 0.3594457169347115,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005578506177958964
+          },
+          {
+            "semente": 52,
+            "valor": 0.31036274006375186,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003937290102794644
+          },
+          {
+            "semente": 53,
+            "valor": 0.3139684900062718,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.002547822339451944
+          },
+          {
+            "semente": 54,
+            "valor": 0.3189012316230604,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0034381583610715305
+          },
+          {
+            "semente": 55,
+            "valor": 0.3171483006182735,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003588047131087291
+          },
+          {
+            "semente": 56,
+            "valor": 0.27486346130312567,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0017040776939680757
+          },
+          {
+            "semente": 57,
+            "valor": 0.3559412189317124,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005174311021043154
+          },
+          {
+            "semente": 58,
+            "valor": 0.35435731617447674,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005595070146473646
+          },
+          {
+            "semente": 59,
+            "valor": 0.3360955459833095,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.004488909299984578
+          },
+          {
+            "semente": 60,
+            "valor": 0.35032066151027563,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.001300549773510462
+          },
+          {
+            "semente": 61,
+            "valor": 0.3054438398951411,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00189298498113033
+          },
+          {
+            "semente": 62,
+            "valor": 0.2806984926377667,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0026785267485696096
+          },
+          {
+            "semente": 63,
+            "valor": 0.2932982508320766,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0010204491657418435
+          },
+          {
+            "semente": 64,
+            "valor": 0.33124527983877106,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009922088855985334
+          },
+          {
+            "semente": 65,
+            "valor": 0.3207524595898673,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005812608469180858
+          },
+          {
+            "semente": 66,
+            "valor": 0.2590311181413173,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0012854283242703657
+          },
+          {
+            "semente": 67,
+            "valor": 0.2951939504675557,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0033064435763111577
+          },
+          {
+            "semente": 68,
+            "valor": 0.350347748283775,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0036970580022459565
+          },
+          {
+            "semente": 69,
+            "valor": 0.3458440896583542,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006745158695861564
+          },
+          {
+            "semente": 70,
+            "valor": 0.310138004289479,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003617397442703729
+          },
+          {
+            "semente": 71,
+            "valor": 0.37561574556903377,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006735234667637036
+          }
+        ],
+        "media": 0.3230132341843921,
+        "intervalo": [
+          0.3125243828670578,
+          0.33319603143814736
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.5,
+          "homofilia": 0.5,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.8577253300734822,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.08791653378183684
+          },
+          {
+            "semente": 43,
+            "valor": 0.8812344560399803,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06357986559030038
+          },
+          {
+            "semente": 44,
+            "valor": 0.9237677101272046,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.10206807953054786
+          },
+          {
+            "semente": 45,
+            "valor": 0.9507216634455063,
+            "consenso": 60,
+            "estabilidade": false,
+            "salto": 0.07128736003009717
+          },
+          {
+            "semente": 46,
+            "valor": 0.9406535477350384,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.08958071025431924
+          },
+          {
+            "semente": 47,
+            "valor": 0.9658621826563363,
+            "consenso": 51,
+            "estabilidade": false,
+            "salto": 0.08015600846245274
+          },
+          {
+            "semente": 48,
+            "valor": 0.9243770317671126,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0751203265536472
+          },
+          {
+            "semente": 49,
+            "valor": 0.8751745451479671,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0481760475565044
+          },
+          {
+            "semente": 50,
+            "valor": 0.8923261610314411,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06546120206670913
+          },
+          {
+            "semente": 51,
+            "valor": 0.9254451385518356,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.08368764662921846
+          },
+          {
+            "semente": 52,
+            "valor": 0.8163072265520803,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06442402505463352
+          },
+          {
+            "semente": 53,
+            "valor": 0.9834652969794754,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 0.06258194336726908
+          },
+          {
+            "semente": 54,
+            "valor": 0.8210985002142784,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.04639624793747754
+          },
+          {
+            "semente": 55,
+            "valor": 0.868751083690256,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06877128355960616
+          },
+          {
+            "semente": 56,
+            "valor": 0.9692832708450039,
+            "consenso": 49,
+            "estabilidade": false,
+            "salto": 0.0663880627141733
+          },
+          {
+            "semente": 57,
+            "valor": 0.8864689189328906,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.08447380854459485
+          },
+          {
+            "semente": 58,
+            "valor": 0.9098486583887249,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.09090177618212525
+          },
+          {
+            "semente": 59,
+            "valor": 0.9515937639107948,
+            "consenso": 59,
+            "estabilidade": false,
+            "salto": 0.06890160559899383
+          },
+          {
+            "semente": 60,
+            "valor": 0.88826295804443,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.05157888209240691
+          },
+          {
+            "semente": 61,
+            "valor": 0.8834102473630261,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06772392110605974
+          },
+          {
+            "semente": 62,
+            "valor": 0.8823829846453872,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.06243655573790763
+          },
+          {
+            "semente": 63,
+            "valor": 0.9517374463630142,
+            "consenso": 60,
+            "estabilidade": false,
+            "salto": 0.0673515791023741
+          },
+          {
+            "semente": 64,
+            "valor": 0.9199799649735494,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.08028911792876536
+          },
+          {
+            "semente": 65,
+            "valor": 0.9675510230326098,
+            "consenso": 49,
+            "estabilidade": false,
+            "salto": 0.056501490206956384
+          },
+          {
+            "semente": 66,
+            "valor": 0.9039838196937474,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.05428215705942774
+          },
+          {
+            "semente": 67,
+            "valor": 0.9532620340361363,
+            "consenso": 58,
+            "estabilidade": false,
+            "salto": 0.07966861298529926
+          },
+          {
+            "semente": 68,
+            "valor": 0.8852739141873759,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.09362312289992925
+          },
+          {
+            "semente": 69,
+            "valor": 0.9592412912262018,
+            "consenso": 54,
+            "estabilidade": false,
+            "salto": 0.1004788188285205
+          },
+          {
+            "semente": 70,
+            "valor": 0.902937946120347,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.07827697306824677
+          },
+          {
+            "semente": 71,
+            "valor": 0.9341570469215548,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.07709024434740408
+          }
+        ],
+        "media": 0.9125428387565595,
+        "intervalo": [
+          0.8968964247097381,
+          0.9274864578104709
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.95,
+          "homofilia": 0.5,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.8615954418282459,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.16807512641505018
+          },
+          {
+            "semente": 43,
+            "valor": 0.9500455879008374,
+            "consenso": 60,
+            "estabilidade": false,
+            "salto": 0.12846284853414924
+          },
+          {
+            "semente": 44,
+            "valor": 0.9193835907579305,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.18221559061314274
+          },
+          {
+            "semente": 45,
+            "valor": 0.95671916990926,
+            "consenso": 57,
+            "estabilidade": false,
+            "salto": 0.13429308315464628
+          },
+          {
+            "semente": 46,
+            "valor": 0.9645759502711105,
+            "consenso": 51,
+            "estabilidade": false,
+            "salto": 0.1402730557421512
+          },
+          {
+            "semente": 47,
+            "valor": 0.9747225896063249,
+            "consenso": 41,
+            "estabilidade": false,
+            "salto": 0.18178343324195712
+          },
+          {
+            "semente": 48,
+            "valor": 0.9313641612048854,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.16900497635380674
+          },
+          {
+            "semente": 49,
+            "valor": 0.9507741623191409,
+            "consenso": 60,
+            "estabilidade": false,
+            "salto": 0.16151589600381788
+          },
+          {
+            "semente": 50,
+            "valor": 0.9074972041884536,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.10711566708941889
+          },
+          {
+            "semente": 51,
+            "valor": 0.9398066985782333,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.16208299379219815
+          },
+          {
+            "semente": 52,
+            "valor": 0.8906341706870055,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.1538279398250022
+          },
+          {
+            "semente": 53,
+            "valor": 0.9851373635581188,
+            "consenso": 34,
+            "estabilidade": false,
+            "salto": 0.18104911978046923
+          },
+          {
+            "semente": 54,
+            "valor": 0.915356910058079,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.12242231771390277
+          },
+          {
+            "semente": 55,
+            "valor": 0.8903175623587427,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.1234546228361213
+          },
+          {
+            "semente": 56,
+            "valor": 0.9839535295208932,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 0.19290816846550662
+          },
+          {
+            "semente": 57,
+            "valor": 0.9859957623580046,
+            "consenso": 34,
+            "estabilidade": false,
+            "salto": 0.20053689600799773
+          },
+          {
+            "semente": 58,
+            "valor": 0.9460921288851313,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.1485009050555488
+          },
+          {
+            "semente": 59,
+            "valor": 0.9567327280811614,
+            "consenso": 56,
+            "estabilidade": false,
+            "salto": 0.1422794667813987
+          },
+          {
+            "semente": 60,
+            "valor": 0.9614517401526128,
+            "consenso": 54,
+            "estabilidade": false,
+            "salto": 0.13315799471565626
+          },
+          {
+            "semente": 61,
+            "valor": 0.9844117620124524,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 0.2190180560047701
+          },
+          {
+            "semente": 62,
+            "valor": 0.9672406816236413,
+            "consenso": 49,
+            "estabilidade": false,
+            "salto": 0.15993296666874157
+          },
+          {
+            "semente": 63,
+            "valor": 0.9697048579320011,
+            "consenso": 46,
+            "estabilidade": false,
+            "salto": 0.13778769730995388
+          },
+          {
+            "semente": 64,
+            "valor": 0.9361255776749723,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.1461268439302993
+          },
+          {
+            "semente": 65,
+            "valor": 0.973803104676715,
+            "consenso": 44,
+            "estabilidade": false,
+            "salto": 0.16028093269609567
+          },
+          {
+            "semente": 66,
+            "valor": 0.9286981366003468,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.13815372339409293
+          },
+          {
+            "semente": 67,
+            "valor": 0.9584607286056617,
+            "consenso": 55,
+            "estabilidade": false,
+            "salto": 0.17599554435992903
+          },
+          {
+            "semente": 68,
+            "valor": 0.9563569668028916,
+            "consenso": 55,
+            "estabilidade": false,
+            "salto": 0.18786657122086792
+          },
+          {
+            "semente": 69,
+            "valor": 0.9616336680224153,
+            "consenso": 52,
+            "estabilidade": false,
+            "salto": 0.14659541113521135
+          },
+          {
+            "semente": 70,
+            "valor": 0.9156500486134439,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.14947391358551332
+          },
+          {
+            "semente": 71,
+            "valor": 0.9385004735143054,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.12090115577517302
+          }
+        ],
+        "media": 0.9454247486101006,
+        "intervalo": [
+          0.9336755201618137,
+          0.9554789999423057
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.15,
+          "homofilia": 0.95,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.2779035107108261,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 43,
+            "valor": 0.260994945255853,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0003238614355335345
+          },
+          {
+            "semente": 44,
+            "valor": 0.26802994259973,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 45,
+            "valor": 0.28511474581629215,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 46,
+            "valor": 0.2878409650657039,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00044839394032802904
+          },
+          {
+            "semente": 47,
+            "valor": 0.2741696078409629,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0005164502081904665
+          },
+          {
+            "semente": 48,
+            "valor": 0.2676409170434977,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 49,
+            "valor": 0.2837642101952583,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 50,
+            "valor": 0.2680736509757905,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0005325412221565129
+          },
+          {
+            "semente": 51,
+            "valor": 0.2905999530241732,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 52,
+            "valor": 0.27120545209534097,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 53,
+            "valor": 0.28153793435631325,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0011966960831473195
+          },
+          {
+            "semente": 54,
+            "valor": 0.2849582374278953,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 55,
+            "valor": 0.27244588758988353,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0010343295473659309
+          },
+          {
+            "semente": 56,
+            "valor": 0.27617405819684027,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0004345095949659372
+          },
+          {
+            "semente": 57,
+            "valor": 0.27488102628488154,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 58,
+            "valor": 0.28929624569101253,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 59,
+            "valor": 0.2765289409631587,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 60,
+            "valor": 0.262350918064559,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0011027788663450222
+          },
+          {
+            "semente": 61,
+            "valor": 0.26948172472648924,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003214890104936474
+          },
+          {
+            "semente": 62,
+            "valor": 0.27787157526190165,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0005967917778031406
+          },
+          {
+            "semente": 63,
+            "valor": 0.26928177226387595,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00033855278266103905
+          },
+          {
+            "semente": 64,
+            "valor": 0.27568578890864703,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 65,
+            "valor": 0.281594474154066,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 66,
+            "valor": 0.28285580952603695,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 67,
+            "valor": 0.26426519399754933,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.000679035597798805
+          },
+          {
+            "semente": 68,
+            "valor": 0.28810889197184797,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0014109588696195052
+          },
+          {
+            "semente": 69,
+            "valor": 0.28615995586923126,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0001410025788158853
+          },
+          {
+            "semente": 70,
+            "valor": 0.272486102491555,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0.0012707910670284317
+          },
+          {
+            "semente": 71,
+            "valor": 0.2908294240339834,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          }
+        ],
+        "media": 0.27707106208010523,
+        "intervalo": [
+          0.2739434892890742,
+          0.2802672323482473
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.5,
+          "homofilia": 0.95,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.31494664232019853,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009824811276957335
+          },
+          {
+            "semente": 43,
+            "valor": 0.2906533386151483,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006289499322815306
+          },
+          {
+            "semente": 44,
+            "valor": 0.34691068291554705,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007362402252004019
+          },
+          {
+            "semente": 45,
+            "valor": 0.3574888927156411,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007770654976978819
+          },
+          {
+            "semente": 46,
+            "valor": 0.3115018328265755,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01131461579890014
+          },
+          {
+            "semente": 47,
+            "valor": 0.3064749386198694,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00626666618054561
+          },
+          {
+            "semente": 48,
+            "valor": 0.2992620698795885,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006606696640465648
+          },
+          {
+            "semente": 49,
+            "valor": 0.3114650790916367,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006897593411870462
+          },
+          {
+            "semente": 50,
+            "valor": 0.28512575598318424,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.003854397553827993
+          },
+          {
+            "semente": 51,
+            "valor": 0.3261105127456182,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007194102784311984
+          },
+          {
+            "semente": 52,
+            "valor": 0.3097461379235321,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0060957364887141985
+          },
+          {
+            "semente": 53,
+            "valor": 0.2962598731699301,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007264181955581206
+          },
+          {
+            "semente": 54,
+            "valor": 0.2966876409042545,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009227000908217597
+          },
+          {
+            "semente": 55,
+            "valor": 0.27244588758988353,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0010343295473659309
+          },
+          {
+            "semente": 56,
+            "valor": 0.28884815330693336,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009781079825620043
+          },
+          {
+            "semente": 57,
+            "valor": 0.3150723937503821,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.008156815887077729
+          },
+          {
+            "semente": 58,
+            "valor": 0.3962429675470375,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.019280701650446264
+          },
+          {
+            "semente": 59,
+            "valor": 0.35963471756852394,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005878413258466053
+          },
+          {
+            "semente": 60,
+            "valor": 0.2730343025815055,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.002866396612929867
+          },
+          {
+            "semente": 61,
+            "valor": 0.3161172424047535,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.007447445854094514
+          },
+          {
+            "semente": 62,
+            "valor": 0.3122455999513103,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00745605387916537
+          },
+          {
+            "semente": 63,
+            "valor": 0.2913452807796737,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.008836012147237282
+          },
+          {
+            "semente": 64,
+            "valor": 0.43883765036769884,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01386446172699285
+          },
+          {
+            "semente": 65,
+            "valor": 0.33320675474124994,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00881923936948259
+          },
+          {
+            "semente": 66,
+            "valor": 0.3468227634663371,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006870817542251828
+          },
+          {
+            "semente": 67,
+            "valor": 0.32185389686904,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01342658181674683
+          },
+          {
+            "semente": 68,
+            "valor": 0.32470779644874503,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.010655582353562787
+          },
+          {
+            "semente": 69,
+            "valor": 0.31255673548927376,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011332449385285104
+          },
+          {
+            "semente": 70,
+            "valor": 0.29693738591546337,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0055090125904373455
+          },
+          {
+            "semente": 71,
+            "valor": 0.34285473392590504,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.005522510948215653
+          }
+        ],
+        "media": 0.3198465886804813,
+        "intervalo": [
+          0.3097270730179751,
+          0.3331172653571183
+        ]
+      },
+      {
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.95,
+          "homofilia": 0.95,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "convergencia",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 0.47463128375611163,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.015100821859706626
+          },
+          {
+            "semente": 43,
+            "valor": 0.6304705286992973,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.014415006311468859
+          },
+          {
+            "semente": 44,
+            "valor": 0.5291385965487725,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011258058645241098
+          },
+          {
+            "semente": 45,
+            "valor": 0.3640561642144613,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.013275566667176109
+          },
+          {
+            "semente": 46,
+            "valor": 0.5698061772367577,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0267800036031538
+          },
+          {
+            "semente": 47,
+            "valor": 0.5139465098718579,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.015642519566759883
+          },
+          {
+            "semente": 48,
+            "valor": 0.37183263144858303,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.009452366818408997
+          },
+          {
+            "semente": 49,
+            "valor": 0.4387267681256777,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.024052503288131133
+          },
+          {
+            "semente": 50,
+            "valor": 0.3235243204084647,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01137117468279436
+          },
+          {
+            "semente": 51,
+            "valor": 0.4209109643389728,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.012152299892431384
+          },
+          {
+            "semente": 52,
+            "valor": 0.3234644121961071,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.00911225481489486
+          },
+          {
+            "semente": 53,
+            "valor": 0.4903065620365076,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.036510457674965635
+          },
+          {
+            "semente": 54,
+            "valor": 0.36416946122194505,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01600299930166027
+          },
+          {
+            "semente": 55,
+            "valor": 0.3405209918195109,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.0031601307642457055
+          },
+          {
+            "semente": 56,
+            "valor": 0.468705048131005,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.043843143970928145
+          },
+          {
+            "semente": 57,
+            "valor": 0.4096091386855467,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.035031345259856184
+          },
+          {
+            "semente": 58,
+            "valor": 0.5800101655898116,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.02668383155734766
+          },
+          {
+            "semente": 59,
+            "valor": 0.3526218666683475,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.006937329758938571
+          },
+          {
+            "semente": 60,
+            "valor": 0.2730343025815055,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.002866396612929867
+          },
+          {
+            "semente": 61,
+            "valor": 0.378536570248893,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01072929578637316
+          },
+          {
+            "semente": 62,
+            "valor": 0.4443678074767552,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.03328201436836942
+          },
+          {
+            "semente": 63,
+            "valor": 0.3120249743932556,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.010837973302856851
+          },
+          {
+            "semente": 64,
+            "valor": 0.46296465544087984,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.035612782592542414
+          },
+          {
+            "semente": 65,
+            "valor": 0.4103881403392463,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.026935850409535167
+          },
+          {
+            "semente": 66,
+            "valor": 0.3628486442688976,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.015552864290940493
+          },
+          {
+            "semente": 67,
+            "valor": 0.32185389686904,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.01342658181674683
+          },
+          {
+            "semente": 68,
+            "valor": 0.5671370874253063,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.03385538527141696
+          },
+          {
+            "semente": 69,
+            "valor": 0.5011809654460452,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.011332449385285104
+          },
+          {
+            "semente": 70,
+            "valor": 0.4230673241744157,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.033954694483036785
+          },
+          {
+            "semente": 71,
+            "valor": 0.4645629128943569,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0.02259292062264684
+          }
+        ],
+        "media": 0.4296139624185445,
+        "intervalo": [
+          0.39855411127079476,
+          0.4626789734697829
+        ]
+      }
+    ],
+    "ensaios": [
+      {
+        "nome": "Sociedade plural",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.85,
+          "homofilia": 0.1,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 96,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 17
+          },
+          {
+            "semente": 43,
+            "valor": 96,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 44,
+            "valor": 96,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 45,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 46,
+            "valor": 1,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 47,
+            "valor": 95,
+            "consenso": 9,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 48,
+            "valor": 96,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 49,
+            "valor": 96,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 50,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 51,
+            "valor": 96,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 52,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 53,
+            "valor": 96,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 54,
+            "valor": 95,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 55,
+            "valor": 96,
+            "consenso": 27,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 56,
+            "valor": 96,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 57,
+            "valor": 96,
+            "consenso": 24,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 58,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 59,
+            "valor": 96,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 60,
+            "valor": 95,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 61,
+            "valor": 96,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 62,
+            "valor": 96,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 63,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 64,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 65,
+            "valor": 96,
+            "consenso": 10,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 66,
+            "valor": 96,
+            "consenso": 11,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 67,
+            "valor": 96,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 68,
+            "valor": 96,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 69,
+            "valor": 96,
+            "consenso": 24,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 70,
+            "valor": 1,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 71,
+            "valor": 96,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 20
+          }
+        ],
+        "media": 89.56666666666666,
+        "intervalo": [
+          80.03333333333333,
+          95.96666666666667
+        ]
+      },
+      {
+        "nome": "Câmara de eco",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.14,
+          "homofilia": 0.96,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 43,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 8
+          },
+          {
+            "semente": 44,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 11
+          },
+          {
+            "semente": 45,
+            "valor": 71,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 46,
+            "valor": 72,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 47,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 48,
+            "valor": 72,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 49,
+            "valor": 71,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 50,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 51,
+            "valor": 71,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 52,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 53,
+            "valor": 2,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 54,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 55,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 56,
+            "valor": 72,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 57,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 58,
+            "valor": 72,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 59,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 6
+          },
+          {
+            "semente": 60,
+            "valor": 23,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 61,
+            "valor": 71,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 62,
+            "valor": 1,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 63,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 8
+          },
+          {
+            "semente": 64,
+            "valor": 95,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 6
+          },
+          {
+            "semente": 65,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 4
+          },
+          {
+            "semente": 66,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 67,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 5
+          },
+          {
+            "semente": 68,
+            "valor": 72,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 69,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 70,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 4
+          },
+          {
+            "semente": 71,
+            "valor": 24,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 4
+          }
+        ],
+        "media": 53.4,
+        "intervalo": [
+          44.03333333333333,
+          63
+        ]
+      },
+      {
+        "nome": "Formação de consenso",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 0,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 0,
+          "difusao": 2,
+          "frequencia": 1,
+          "mudanca": 1,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.25,
+          "conflito": 0,
+          "cooperacao": 1,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 95,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 43,
+            "valor": 94,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 44,
+            "valor": 95,
+            "consenso": 7,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 45,
+            "valor": 96,
+            "consenso": 5,
+            "estabilidade": false,
+            "salto": 28
+          },
+          {
+            "semente": 46,
+            "valor": 93,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 47,
+            "valor": 95,
+            "consenso": 7,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 48,
+            "valor": 94,
+            "consenso": 12,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 49,
+            "valor": 92,
+            "consenso": 5,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 50,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 51,
+            "valor": 95,
+            "consenso": 5,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 52,
+            "valor": 95,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 53,
+            "valor": 96,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 54,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 34
+          },
+          {
+            "semente": 55,
+            "valor": 92,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 30
+          },
+          {
+            "semente": 56,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 28
+          },
+          {
+            "semente": 57,
+            "valor": 94,
+            "consenso": 11,
+            "estabilidade": false,
+            "salto": 30
+          },
+          {
+            "semente": 58,
+            "valor": 95,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 59,
+            "valor": 95,
+            "consenso": 7,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 60,
+            "valor": 96,
+            "consenso": 8,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 61,
+            "valor": 96,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 29
+          },
+          {
+            "semente": 62,
+            "valor": 95,
+            "consenso": 7,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 63,
+            "valor": 93,
+            "consenso": 6,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 64,
+            "valor": 95,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 27
+          },
+          {
+            "semente": 65,
+            "valor": 95,
+            "consenso": 7,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 66,
+            "valor": 94,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 67,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 68,
+            "valor": 95,
+            "consenso": 5,
+            "estabilidade": false,
+            "salto": 28
+          },
+          {
+            "semente": 69,
+            "valor": 94,
+            "consenso": 5,
+            "estabilidade": false,
+            "salto": 31
+          },
+          {
+            "semente": 70,
+            "valor": 93,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 26
+          },
+          {
+            "semente": 71,
+            "valor": 96,
+            "consenso": 4,
+            "estabilidade": false,
+            "salto": 24
+          }
+        ],
+        "media": 94.33333333333333,
+        "intervalo": [
+          93.9,
+          94.76666666666667
+        ]
+      },
+      {
+        "nome": "Polarização extrema",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 2,
+          "opinioes": 2,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 2,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.2,
+          "homofilia": 0.75,
+          "emocao": 1,
+          "conflito": 0.85,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 43,
+            "valor": 41,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 8
+          },
+          {
+            "semente": 44,
+            "valor": 47,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 10
+          },
+          {
+            "semente": 45,
+            "valor": 47,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 46,
+            "valor": 1,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 0
+          },
+          {
+            "semente": 47,
+            "valor": 48,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 10
+          },
+          {
+            "semente": 48,
+            "valor": 84,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 12
+          },
+          {
+            "semente": 49,
+            "valor": 43,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 10
+          },
+          {
+            "semente": 50,
+            "valor": 47,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 51,
+            "valor": 2,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 1
+          },
+          {
+            "semente": 52,
+            "valor": 77,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 11
+          },
+          {
+            "semente": 53,
+            "valor": 28,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 4
+          },
+          {
+            "semente": 54,
+            "valor": 46,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 12
+          },
+          {
+            "semente": 55,
+            "valor": 45,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 8
+          },
+          {
+            "semente": 56,
+            "valor": 42,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 10
+          },
+          {
+            "semente": 57,
+            "valor": 47,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 8
+          },
+          {
+            "semente": 58,
+            "valor": 83,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 12
+          },
+          {
+            "semente": 59,
+            "valor": 44,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 6
+          },
+          {
+            "semente": 60,
+            "valor": 40,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 61,
+            "valor": 42,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 12
+          },
+          {
+            "semente": 62,
+            "valor": 45,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 63,
+            "valor": 42,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 64,
+            "valor": 90,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 11
+          },
+          {
+            "semente": 65,
+            "valor": 46,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 66,
+            "valor": 46,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 67,
+            "valor": 42,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 5
+          },
+          {
+            "semente": 68,
+            "valor": 39,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 8
+          },
+          {
+            "semente": 69,
+            "valor": 56,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 9
+          },
+          {
+            "semente": 70,
+            "valor": 45,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          },
+          {
+            "semente": 71,
+            "valor": 49,
+            "consenso": null,
+            "estabilidade": true,
+            "salto": 7
+          }
+        ],
+        "media": 46.733333333333334,
+        "intervalo": [
+          39.7,
+          53.233333333333334
+        ]
+      },
+      {
+        "nome": "Informação não verificada",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 0,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.55,
+          "repeticao": 0.15,
+          "verificacao": 0,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.05,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 94,
+            "consenso": 55,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 43,
+            "valor": 93,
+            "consenso": 35,
+            "estabilidade": false,
+            "salto": 13
+          },
+          {
+            "semente": 44,
+            "valor": 94,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 45,
+            "valor": 94,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 46,
+            "valor": 92,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 47,
+            "valor": 95,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 48,
+            "valor": 94,
+            "consenso": 40,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 49,
+            "valor": 95,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 50,
+            "valor": 95,
+            "consenso": 51,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 51,
+            "valor": 94,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 52,
+            "valor": 95,
+            "consenso": 37,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 53,
+            "valor": 95,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 54,
+            "valor": 88,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 14
+          },
+          {
+            "semente": 55,
+            "valor": 96,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 56,
+            "valor": 96,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 57,
+            "valor": 93,
+            "consenso": 35,
+            "estabilidade": false,
+            "salto": 17
+          },
+          {
+            "semente": 58,
+            "valor": 94,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 59,
+            "valor": 93,
+            "consenso": 30,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 60,
+            "valor": 95,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 61,
+            "valor": 94,
+            "consenso": 27,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 62,
+            "valor": 92,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 63,
+            "valor": 94,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 64,
+            "valor": 95,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 65,
+            "valor": 94,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 66,
+            "valor": 96,
+            "consenso": 27,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 67,
+            "valor": 92,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 68,
+            "valor": 94,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 10
+          },
+          {
+            "semente": 69,
+            "valor": 95,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 70,
+            "valor": 94,
+            "consenso": 37,
+            "estabilidade": false,
+            "salto": 13
+          },
+          {
+            "semente": 71,
+            "valor": 92,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 16
+          }
+        ],
+        "media": 93.9,
+        "intervalo": [
+          93.33333333333333,
+          94.43333333333334
+        ]
+      },
+      {
+        "nome": "Verificação factual",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 0,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.55,
+          "repeticao": 0.15,
+          "verificacao": 0.9,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.05,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 1,
+            "consenso": 51,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 43,
+            "valor": 1,
+            "consenso": 34,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 44,
+            "valor": 1,
+            "consenso": 22,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 45,
+            "valor": 1,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 46,
+            "valor": 1,
+            "consenso": 20,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 47,
+            "valor": 3,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 48,
+            "valor": 1,
+            "consenso": 42,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 49,
+            "valor": 1,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 50,
+            "valor": 5,
+            "consenso": 56,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 51,
+            "valor": 1,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 52,
+            "valor": 1,
+            "consenso": 46,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 53,
+            "valor": 1,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 54,
+            "valor": 1,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 55,
+            "valor": 3,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 56,
+            "valor": 1,
+            "consenso": 24,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 57,
+            "valor": 1,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 58,
+            "valor": 3,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 59,
+            "valor": 1,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 60,
+            "valor": 1,
+            "consenso": 31,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 61,
+            "valor": 1,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 62,
+            "valor": 2,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 63,
+            "valor": 1,
+            "consenso": 31,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 64,
+            "valor": 4,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 65,
+            "valor": 1,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 66,
+            "valor": 1,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 67,
+            "valor": 3,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 1
+          },
+          {
+            "semente": 68,
+            "valor": 1,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 69,
+            "valor": 1,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 70,
+            "valor": 1,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 71,
+            "valor": 1,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 0
+          }
+        ],
+        "media": 1.5333333333333334,
+        "intervalo": [
+          1.2,
+          1.9333333333333333
+        ]
+      },
+      {
+        "nome": "Comportamento automatizado",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.8,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0.3,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 96,
+            "consenso": 57,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 43,
+            "valor": 96,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 44,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 27
+          },
+          {
+            "semente": 45,
+            "valor": 96,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 46,
+            "valor": 96,
+            "consenso": 14,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 47,
+            "valor": 96,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 27
+          },
+          {
+            "semente": 48,
+            "valor": 96,
+            "consenso": 39,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 49,
+            "valor": 96,
+            "consenso": 21,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 50,
+            "valor": 96,
+            "consenso": 56,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 51,
+            "valor": 96,
+            "consenso": 19,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 52,
+            "valor": 96,
+            "consenso": 44,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 53,
+            "valor": 96,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 54,
+            "valor": 96,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 55,
+            "valor": 96,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 56,
+            "valor": 96,
+            "consenso": 25,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 57,
+            "valor": 96,
+            "consenso": 31,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 58,
+            "valor": 96,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 59,
+            "valor": 96,
+            "consenso": 35,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 60,
+            "valor": 96,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 61,
+            "valor": 96,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 62,
+            "valor": 96,
+            "consenso": 34,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 63,
+            "valor": 96,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 64,
+            "valor": 96,
+            "consenso": 34,
+            "estabilidade": false,
+            "salto": 28
+          },
+          {
+            "semente": 65,
+            "valor": 96,
+            "consenso": 15,
+            "estabilidade": false,
+            "salto": 26
+          },
+          {
+            "semente": 66,
+            "valor": 96,
+            "consenso": 30,
+            "estabilidade": false,
+            "salto": 24
+          },
+          {
+            "semente": 67,
+            "valor": 96,
+            "consenso": 27,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 68,
+            "valor": 96,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 69,
+            "valor": 96,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 25
+          },
+          {
+            "semente": 70,
+            "valor": 96,
+            "consenso": 37,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 71,
+            "valor": 96,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 27
+          }
+        ],
+        "media": 96,
+        "intervalo": [
+          96,
+          96
+        ]
+      },
+      {
+        "nome": "Escalada de conflitos",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.95,
+          "conflito": 0.85,
+          "cooperacao": 0.25,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 15,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 43,
+            "valor": 19,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 44,
+            "valor": 32,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 45,
+            "valor": 57,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 10
+          },
+          {
+            "semente": 46,
+            "valor": 5,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 47,
+            "valor": 42,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 8
+          },
+          {
+            "semente": 48,
+            "valor": 20,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 49,
+            "valor": 7,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 50,
+            "valor": 19,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 51,
+            "valor": 36,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 4
+          },
+          {
+            "semente": 52,
+            "valor": 8,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 53,
+            "valor": 35,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 54,
+            "valor": 35,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 4
+          },
+          {
+            "semente": 55,
+            "valor": 4,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 56,
+            "valor": 32,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 57,
+            "valor": 3,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 2
+          },
+          {
+            "semente": 58,
+            "valor": 39,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 5
+          },
+          {
+            "semente": 59,
+            "valor": 11,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 60,
+            "valor": 70,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 9
+          },
+          {
+            "semente": 61,
+            "valor": 36,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 5
+          },
+          {
+            "semente": 62,
+            "valor": 20,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 3
+          },
+          {
+            "semente": 63,
+            "valor": 43,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 5
+          },
+          {
+            "semente": 64,
+            "valor": 64,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 10
+          },
+          {
+            "semente": 65,
+            "valor": 1,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 66,
+            "valor": 52,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          },
+          {
+            "semente": 67,
+            "valor": 39,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 5
+          },
+          {
+            "semente": 68,
+            "valor": 16,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 4
+          },
+          {
+            "semente": 69,
+            "valor": 15,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 4
+          },
+          {
+            "semente": 70,
+            "valor": 59,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 7
+          },
+          {
+            "semente": 71,
+            "valor": 53,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 6
+          }
+        ],
+        "media": 29.566666666666666,
+        "intervalo": [
+          22.533333333333335,
+          36.166666666666664
+        ]
+      },
+      {
+        "nome": "Efeito de manada",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 3,
+          "difusao": 2,
+          "frequencia": 0.85,
+          "mudanca": 1,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.25,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.1,
+          "resistencia": 0,
+          "automaticos": 0,
+          "rigor": 0.5,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 43,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 44,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 45,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 46,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 47,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 48,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 49,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 17
+          },
+          {
+            "semente": 50,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 51,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 52,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 53,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 23
+          },
+          {
+            "semente": 54,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 55,
+            "valor": 1,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 56,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 57,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 58,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 59,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 60,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 61,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 20
+          },
+          {
+            "semente": 62,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 63,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 22
+          },
+          {
+            "semente": 64,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 19
+          },
+          {
+            "semente": 65,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 18
+          },
+          {
+            "semente": 66,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 67,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 15
+          },
+          {
+            "semente": 68,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 16
+          },
+          {
+            "semente": 69,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 21
+          },
+          {
+            "semente": 70,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 17
+          },
+          {
+            "semente": 71,
+            "valor": 96,
+            "consenso": null,
+            "estabilidade": false,
+            "salto": 19
+          }
+        ],
+        "media": 92.83333333333333,
+        "intervalo": [
+          86.5,
+          96
+        ]
+      },
+      {
+        "nome": "Rigor argumentativo coletivo",
+        "configuracao": {
+          "agentes": 96,
+          "grupos": 4,
+          "opinioes": 9,
+          "diversidade": 1,
+          "rede": 1,
+          "grau": 6,
+          "atalhos": 0.18,
+          "modelo": 1,
+          "difusao": 1,
+          "frequencia": 0.85,
+          "mudanca": 0.85,
+          "abertura": 0.65,
+          "homofilia": 0.25,
+          "emocao": 0.6,
+          "conflito": 0.08,
+          "cooperacao": 0.85,
+          "propagacao": 0.35,
+          "repeticao": 0.15,
+          "verificacao": 0.8,
+          "resistencia": 0.1,
+          "automaticos": 0,
+          "rigor": 0.85,
+          "limiar": 0.24,
+          "recuperacao": 0.14,
+          "iteracoes": 60,
+          "semente": 42
+        },
+        "medida": "cascata",
+        "dados": [
+          {
+            "semente": 42,
+            "valor": 1,
+            "consenso": 56,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 43,
+            "valor": 1,
+            "consenso": 39,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 44,
+            "valor": 1,
+            "consenso": 20,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 45,
+            "valor": 1,
+            "consenso": 16,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 46,
+            "valor": 1,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 47,
+            "valor": 1,
+            "consenso": 43,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 48,
+            "valor": 1,
+            "consenso": 42,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 49,
+            "valor": 1,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 50,
+            "valor": 1,
+            "consenso": 54,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 51,
+            "valor": 1,
+            "consenso": 18,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 52,
+            "valor": 1,
+            "consenso": 46,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 53,
+            "valor": 1,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 54,
+            "valor": 1,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 55,
+            "valor": 1,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 56,
+            "valor": 1,
+            "consenso": 23,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 57,
+            "valor": 1,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 58,
+            "valor": 1,
+            "consenso": 30,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 59,
+            "valor": 1,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 60,
+            "valor": 1,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 61,
+            "valor": 1,
+            "consenso": 29,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 62,
+            "valor": 1,
+            "consenso": 28,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 63,
+            "valor": 1,
+            "consenso": 39,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 64,
+            "valor": 1,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 65,
+            "valor": 1,
+            "consenso": 13,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 66,
+            "valor": 1,
+            "consenso": 26,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 67,
+            "valor": 1,
+            "consenso": 33,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 68,
+            "valor": 1,
+            "consenso": 36,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 69,
+            "valor": 1,
+            "consenso": 17,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 70,
+            "valor": 1,
+            "consenso": 38,
+            "estabilidade": false,
+            "salto": 0
+          },
+          {
+            "semente": 71,
+            "valor": 1,
+            "consenso": 32,
+            "estabilidade": false,
+            "salto": 0
+          }
+        ],
+        "media": 1,
+        "intervalo": [
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

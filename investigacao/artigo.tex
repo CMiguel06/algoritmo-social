@@ -1,0 +1,29 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\title{Abertura e convergência em redes sintéticas}
+\author{Projeto Algoritmo Social}
+\date{13 de dezembro de 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Estudámos uma variante de confiança limitada em 270 trajetórias artificiais. A convergência final aumentou com a abertura nos três níveis de homofilia estudados. O ensaio testa uma especificação matemática e não permite previsões sobre utilizadores reais.
+\end{abstract}
+\section{Método}
+Partimos do modelo de Hegselmann e Krause \cite{hk}. Cada execução tem 96 agentes em quatro grupos, com opiniões em $[0,1]$, grau inicial seis e 60 iterações. Uma aresta entre grupos é removida com probabilidade $h$. A mesma probabilidade condiciona a escolha inicial da opinião pelo grupo. Os vizinhos ativos cuja distância não excede a abertura entram na média local. A estatística final é $C=1-2\sigma_x$, com desvio padrão populacional. Usámos as sementes 42 a 71 em cada célula.
+\section{Resultados}
+\begin{center}
+\begin{tabular}{r|rrr}
+&\multicolumn{3}{c}{Abertura}\\
+$h$ & 0,15 & 0,50 & 0,95\\ \hline
+0,00 & 0,390 & 0,977 & 0,997\\
+0,50 & 0,323 & 0,913 & 0,945\\
+0,95 & 0,277 & 0,320 & 0,430
+\end{tabular}
+\end{center}
+\section{Discussão}
+O aumento médio entre os extremos de abertura foi 0,607 para $h=0$ e 0,153 para $h=0{,}95$. A comparação não separa efeitos de topologia e inicialização. A repetição em sementes diferentes quantifica apenas variação interna do simulador. O ficheiro \texttt{resultados/estudo.json} conserva as medições.
+\begin{thebibliography}{1}
+\bibitem{hk} R. Hegselmann e U. Krause. Opinion dynamics and bounded confidence models, analysis and simulation. \emph{Journal of Artificial Societies and Social Simulation}, 5(3), 2002.
+\end{thebibliography}
+\end{document}

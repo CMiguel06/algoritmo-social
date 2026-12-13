@@ -1,0 +1,1 @@
+"""Recursos locais da interface."""

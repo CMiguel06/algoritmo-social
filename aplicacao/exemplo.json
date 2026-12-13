@@ -1,0 +1,96 @@
+{
+  "comentarios": [
+    {
+      "id": 1,
+      "texto": "A biblioteca abriu em março.",
+      "autor": "P1",
+      "resposta": null,
+      "data": "2026-03-10T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "texto": "A biblioteca não abriu em março.",
+      "autor": "P2",
+      "resposta": 1,
+      "data": "2026-03-10T10:02:00Z"
+    },
+    {
+      "id": 3,
+      "texto": "Segundo o boletim, a biblioteca abriu em março. Logo, podemos consultar o arquivo.",
+      "autor": "P1",
+      "resposta": 2,
+      "data": "2026-03-10T10:03:00Z"
+    },
+    {
+      "id": 4,
+      "texto": "Ou aceitas o horário ou és um idiota. Mas tu também chegaste tarde!",
+      "autor": "P3",
+      "resposta": 3,
+      "data": "2026-03-10T10:04:00Z"
+    },
+    {
+      "id": 5,
+      "texto": "Que vergonha! Estou farto deste atraso.",
+      "autor": "P2",
+      "resposta": 4,
+      "data": "2026-03-10T10:06:00Z"
+    },
+    {
+      "id": 6,
+      "texto": "Excelente, outra vez um atraso! 🙄",
+      "autor": "P4",
+      "resposta": 5,
+      "data": "2026-03-10T10:08:00Z"
+    },
+    {
+      "id": 7,
+      "texto": "Discordo da ideia porque exclui quem trabalha.",
+      "autor": "P5",
+      "resposta": 4,
+      "data": "2026-03-10T10:12:00Z"
+    },
+    {
+      "id": 8,
+      "texto": "Talvez o horário mude. Espero que sim!",
+      "autor": "P3",
+      "resposta": 7,
+      "data": "2026-03-10T10:14:00Z"
+    },
+    {
+      "id": 9,
+      "texto": "A biblioteca abriu em março.",
+      "autor": "P6",
+      "resposta": 1,
+      "data": "2026-03-10T10:15:00Z"
+    },
+    {
+      "id": 10,
+      "texto": "A biblioteca abriu em março.",
+      "autor": "P7",
+      "resposta": 1,
+      "data": "2026-03-10T10:15:00Z"
+    },
+    {
+      "id": 11,
+      "texto": "O arquivo tem 40 lugares.",
+      "autor": "P5",
+      "resposta": 3,
+      "data": "2026-03-10T10:18:00Z"
+    },
+    {
+      "id": 12,
+      "texto": "Estou feliz mas tenho medo de perder o acesso.",
+      "autor": "P3",
+      "resposta": 8,
+      "data": "2026-03-10T10:30:00Z"
+    }
+  ],
+  "documentos": [
+    {
+      "fonte": "Boletim da biblioteca fictícia",
+      "versao": "1",
+      "data": "2026-03-01",
+      "texto": "A biblioteca abriu em março. O arquivo tem 40 lugares."
+    }
+  ]
+}

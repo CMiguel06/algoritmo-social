@@ -1,0 +1,21 @@
+name: Publicar demonstração por decisão manual
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar apenas recursos públicos
+        run: |
+          mkdir publico
+          cp aplicacao/index.html aplicacao/estilo.css aplicacao/laboratorio.js publico/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publico
+      - uses: actions/deploy-pages@v4

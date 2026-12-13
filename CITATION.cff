@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao usar o programa, indique a versão e o identificador da revisão Git."
+title: "Algoritmo Social"
+authors:
+  - name: "Projeto Algoritmo Social"
+version: 0.1.0
+date-released: 2026-12-13
+license: Apache-2.0
+type: software
+abstract: "Laboratório experimental em português para análise discursiva e simulação de redes artificiais."

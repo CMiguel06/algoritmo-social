@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "none",
+    "lib": ["DOM", "ES2022", "DOM.Iterable"],
+    "strict": true,
+    "outFile": "aplicacao/laboratorio.js",
+    "ignoreDeprecations": "6.0",
+    "noEmitOnError": true
+  },
+  "files": ["simuladores/motor.ts", "interface/painel.ts"]
+}

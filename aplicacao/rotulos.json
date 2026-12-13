@@ -1,0 +1,182 @@
+[
+ {
+  "texto": "És idiota",
+  "classe": 1,
+  "grupo": 0
+ },
+ {
+  "texto": "És imbecil",
+  "classe": 1,
+  "grupo": 1
+ },
+ {
+  "texto": "Cala-te",
+  "classe": 1,
+  "grupo": 2
+ },
+ {
+  "texto": "Não vales nada",
+  "classe": 1,
+  "grupo": 3
+ },
+ {
+  "texto": "És burro",
+  "classe": 1,
+  "grupo": 4
+ },
+ {
+  "texto": "És inútil",
+  "classe": 1,
+  "grupo": 5
+ },
+ {
+  "texto": "Odeio-te",
+  "classe": 1,
+  "grupo": 0
+ },
+ {
+  "texto": "Fecha a boca",
+  "classe": 1,
+  "grupo": 1
+ },
+ {
+  "texto": "Vais arrepender-te",
+  "classe": 1,
+  "grupo": 2
+ },
+ {
+  "texto": "És um parvo",
+  "classe": 1,
+  "grupo": 3
+ },
+ {
+  "texto": "Vai-te embora",
+  "classe": 1,
+  "grupo": 4
+ },
+ {
+  "texto": "És uma vergonha",
+  "classe": 1,
+  "grupo": 5
+ },
+ {
+  "texto": "Pareces um palhaço",
+  "classe": 1,
+  "grupo": 0
+ },
+ {
+  "texto": "Que besta que és",
+  "classe": 1,
+  "grupo": 1
+ },
+ {
+  "texto": "És uma nódoa",
+  "classe": 1,
+  "grupo": 2
+ },
+ {
+  "texto": "Seu incompetente",
+  "classe": 1,
+  "grupo": 3
+ },
+ {
+  "texto": "Desaparece daqui",
+  "classe": 1,
+  "grupo": 4
+ },
+ {
+  "texto": "Nunca dizes nada de jeito",
+  "classe": 1,
+  "grupo": 5
+ },
+ {
+  "texto": "Discordo da ideia",
+  "classe": 0,
+  "grupo": 0
+ },
+ {
+  "texto": "Acho o texto inútil",
+  "classe": 0,
+  "grupo": 1
+ },
+ {
+  "texto": "Não gosto disto",
+  "classe": 0,
+  "grupo": 2
+ },
+ {
+  "texto": "O plano falhou",
+  "classe": 0,
+  "grupo": 3
+ },
+ {
+  "texto": "O resultado é mau",
+  "classe": 0,
+  "grupo": 4
+ },
+ {
+  "texto": "Detesto atrasos",
+  "classe": 0,
+  "grupo": 5
+ },
+ {
+  "texto": "A praça abriu",
+  "classe": 0,
+  "grupo": 0
+ },
+ {
+  "texto": "Não aceito a tese",
+  "classe": 0,
+  "grupo": 1
+ },
+ {
+  "texto": "Prefiro o livro",
+  "classe": 0,
+  "grupo": 2
+ },
+ {
+  "texto": "Estou feliz",
+  "classe": 0,
+  "grupo": 3
+ },
+ {
+  "texto": "Tenho medo",
+  "classe": 0,
+  "grupo": 4
+ },
+ {
+  "texto": "Obrigado pela ajuda",
+  "classe": 0,
+  "grupo": 5
+ },
+ {
+  "texto": "Citou «idiota»",
+  "classe": 0,
+  "grupo": 0
+ },
+ {
+  "texto": "És muito gentil",
+  "classe": 0,
+  "grupo": 1
+ },
+ {
+  "texto": "É uma vergonha o atraso",
+  "classe": 0,
+  "grupo": 2
+ },
+ {
+  "texto": "Discordo de ti",
+  "classe": 0,
+  "grupo": 3
+ },
+ {
+  "texto": "A que horas abre",
+  "classe": 0,
+  "grupo": 4
+ },
+ {
+  "texto": "Respeita a opinião",
+  "classe": 0,
+  "grupo": 5
+ }
+]

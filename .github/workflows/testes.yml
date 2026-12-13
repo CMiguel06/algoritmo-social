@@ -1,0 +1,29 @@
+name: Testes do laboratório
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: python -m pip install -c configuracoes/ambiente.txt -e '.[testes,investigacao]' pip-audit
+      - run: python -m pip check
+      - run: python -m pip_audit --disable-pip --no-deps -r configuracoes/ambiente.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: ruff check codigo api experiencias testes
+      - run: ruff format --check codigo api experiencias testes
+      - run: mypy codigo api --ignore-missing-imports --follow-imports=silent
+      - run: npx --yes --package typescript@6.0.3 tsc -p tsconfig.json
+      - run: git diff --exit-code aplicacao/laboratorio.js
+      - run: node --test testes/simulacao.mjs
+      - run: python -m pytest -q
+        env:
+          TESTAR_INTERFACE: "1"
+      - run: python -m experiencias.reproduzir

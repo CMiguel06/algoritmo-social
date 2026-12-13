@@ -1,0 +1,5 @@
+id,autor,data,resposta,texto
+1,x,2026-02-01T10:00:00Z,,A biblioteca abriu em março.
+2,y,2026-02-01T10:00:01Z,1,A biblioteca não abriu em março.
+3,x,2026-02-01T10:00:02Z,2,A biblioteca abriu em março.
+4,y,2026-02-01T10:00:03Z,3,A biblioteca não abriu em março.
