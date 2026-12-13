@@ -18,20 +18,41 @@ def test_navegacao(url, tmp_path):
         erros = []
         p.on("pageerror", lambda e: erros.append(str(e)))
         p.goto(url)
-        expect(p.locator("#ligacao")).to_contain_text("Motor local")
+        expect(p.locator("#onda")).to_be_visible()
+        expect(p.locator("h1")).to_have_text("Algoritmo Social")
+        expect(p.locator("body")).not_to_contain_text("0.1.0")
+        p.click("#movimento")
+        expect(p.locator("#movimento")).to_have_attribute("data-pausa", "true")
+        p.select_option("#idioma", "en")
+        expect(p.locator("html")).to_have_attribute("lang", "en")
+        expect(p.locator(".ctas a")).to_have_text("Explore the simulator")
+        expect(p.locator("#movimento")).to_have_attribute("data-pausa", "true")
+        p.reload()
+        expect(p.locator("#idioma")).to_have_value("en")
+        p.select_option("#idioma", "pt")
+        p.click("#movimento")
         p.locator("#gA").wait_for()
         p.screenshot(path="output/playwright/inicio.png")
+        p.click("#verProgramas")
+        expect(p.locator("#programas a")).to_have_count(12)
         p.locator("#gA").press("ArrowRight")
         expect(p.locator("#nA")).to_contain_text("Agente 1 ")
         p.click("#passo")
         expect(p.locator("#resumo")).to_contain_text("6 / 60")
         p.click("#tema")
         p.click("nav a[href='#simular']")
+        expect(p.locator("h1")).to_have_text("Simulador social")
         p.select_option("#caso", "5")
+        expect(p.locator("#caso")).to_have_value("5")
         p.click("#play")
         p.click("#play")
         p.click("#zero")
         p.click("#passo")
+        expect(p.locator("#caso")).to_have_value("5")
+        p.select_option("#idioma", "en")
+        expect(p.locator("#caso")).to_have_value("5")
+        expect(p.locator("#resumo")).to_contain_text("1 / 60")
+        p.select_option("#idioma", "pt")
         with p.expect_download() as d:
             p.click("#exportar")
         obj = json.loads(d.value.path().read_text("utf8"))
@@ -49,6 +70,10 @@ def test_navegacao(url, tmp_path):
         p.click("#executar")
         expect(p.locator("#res")).to_contain_text("possível contradição")
         assert p.locator("#res script").count() == 0
+        p.select_option("#idioma", "en")
+        expect(p.locator("#res")).to_contain_text("possible contradiction")
+        assert "biblioteca" in p.input_value("#texto")
+        p.select_option("#idioma", "pt")
         p.click("nav a[href='#metricas']")
         p.select_option("#met", "4")
         p.locator("#w0").press("Home")
@@ -70,23 +95,51 @@ def test_navegacao(url, tmp_path):
         ]:
             assert p.request.get(url + "/" + nome).status == 200
         p.set_viewport_size({"width": 390, "height": 844})
-        p.click("nav a[href='#inicio']")
+        p.click(".marca")
         p.locator("#gA").wait_for()
-        p.screenshot(path="output/playwright/movel.png", full_page=True)
+        p.screenshot(path="output/playwright/movel.png")
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         from scripts.demonstracao import gerar
 
         destino = tmp_path / "demo.html"
         gerar(destino)
         p.goto(destino.as_uri())
-        expect(p.locator("#ligacao")).to_contain_text("estática")
+        expect(p.locator("#onda")).to_be_visible()
+        p.click("#alternar")
         p.click("nav a[href='#universos']")
         expect(p.locator("canvas")).to_have_count(2)
         p.goto(Path("aplicacao/index.html").resolve().as_uri())
-        expect(p.locator("#ligacao")).to_contain_text("estática")
+        expect(p.locator("#onda")).to_be_visible()
         p.click("#passo")
         expect(p.locator("#resumo")).to_contain_text("6 / 60")
+        p.click("#alternar")
         p.click("nav a[href='#analisar']")
-        expect(p.locator("#conteudo")).to_contain_text("Requer o motor")
+        expect(p.locator("#leitura")).to_contain_text("biblioteca")
+        p.screenshot(path="output/playwright/analise.png")
+        p.select_option("#idioma", "en")
+        expect(p.locator("#leitura")).to_contain_text("March")
+        p.select_option("#ficha", "11")
+        expect(p.locator("#leitura")).to_contain_text("ironic")
+        p.click("#alternar")
+        p.click("nav a[href='#comparar']")
+        expect(p.locator("#leitura tbody tr")).to_have_count(2)
+        for area in [
+            "inicio",
+            "analisar",
+            "comparar",
+            "simular",
+            "universos",
+            "metricas",
+            "investigar",
+            "documentacao",
+        ]:
+            p.goto(destino.as_uri() + "#" + area)
+            if area == "inicio":
+                expect(p.locator("#onda")).to_be_visible()
+            else:
+                expect(p.locator("nav a[aria-current]")).to_have_attribute("href", "#" + area)
+            p.locator("h1").wait_for()
+            assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), area
+            expect(p.locator("body")).not_to_contain_text("0.1.0")
         assert not erros, erros
         browser.close()

@@ -9,36 +9,70 @@
   </head>
   <body>
     <a href="#principal" class="saltar">Saltar para o conteúdo</a>
-    <aside>
-      <div class="marca">
-        <svg width="40" height="44" viewBox="0 0 42 46" aria-hidden="true">
-          <g fill="none" stroke="#73ebc2" stroke-width="1.8">
-            <path d="M5 32L19 5L37 32L12 39L5 32L29 17L19 5L12 39L37 32L5 32" />
-          </g>
-          <g fill="#73ebc2">
-            <circle cx="19" cy="5" r="4" />
-            <circle cx="5" cy="32" r="4" />
-            <circle cx="37" cy="32" r="4" />
-            <circle cx="12" cy="39" r="3" />
-            <circle cx="29" cy="17" r="3" />
-          </g></svg
-        >Algoritmo<br />Social
-      </div>
-      <nav aria-label="Áreas do laboratório"></nav>
-      <div class="rodape">
-        Edição experimental<br /><b>v0.1.0</b> · Português
-      </div>
-    </aside>
-    <main id="principal" tabindex="-1">
-      <header>
-        <span id="trilho">Laboratório</span>
-        <div class="linha">
-          <span id="ligacao" role="status">A verificar o motor…</span
-          ><button id="tema" aria-label="Alternar tema claro e escuro">
-            ◐ Tema
+    <header class="topo">
+      <div class="limite">
+        <a href="#inicio" class="marca"
+          ><svg width="40" height="44" viewBox="0 0 42 46" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.8">
+              <path
+                d="M5 32L19 5L37 32L12 39L5 32L29 17L19 5L12 39L37 32L5 32"
+              />
+            </g>
+            <g fill="currentColor">
+              <circle cx="19" cy="5" r="4" />
+              <circle cx="5" cy="32" r="4" />
+              <circle cx="37" cy="32" r="4" />
+              <circle cx="12" cy="39" r="3" />
+              <circle cx="29" cy="17" r="3" />
+            </g></svg
+          >Algoritmo Social</a
+        >
+        <nav id="menu" aria-label="Áreas do laboratório"></nav>
+        <div class="acoes">
+          <label class="idioma">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4.25" ry="9.5" />
+              <path d="M2.5 12h19" />
+            </svg>
+            <select id="idioma" aria-label="Idioma">
+              <option value="pt">PT-PT</option>
+              <option value="en">EN-EN</option>
+            </select>
+            <svg viewBox="0 0 12 12" aria-hidden="true">
+              <path d="m2 4 4 4 4-4" /></svg
+          ></label>
+          <button
+            id="tema"
+            class="redondo"
+            aria-label="Alternar tema claro e escuro"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.9 14a9.25 9.25 0 0 1-11-11 9.25 9.25 0 1 0 11 11Z"
+              /></svg
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5" />
+              <path
+                d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M17.8 6.2 20 4"
+              />
+            </svg>
+          </button>
+          <button
+            id="alternar"
+            class="redondo"
+            aria-label="Menu"
+            aria-expanded="false"
+            aria-controls="menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 8h18M3 16h18" />
+            </svg>
           </button>
         </div>
-      </header>
+      </div>
+    </header>
+    <main id="principal" tabindex="-1">
       <div id="erro" role="alert"></div>
       <div id="conteudo"></div>
     </main>

@@ -8,5 +8,11 @@
     "ignoreDeprecations": "6.0",
     "noEmitOnError": true
   },
-  "files": ["simuladores/motor.ts", "interface/painel.ts"]
+  "files": [
+    "simuladores/motor.ts",
+    "interface/idioma.ts",
+    "interface/exemplo.ts",
+    "interface/onda.ts",
+    "interface/painel.ts"
+  ]
 }
