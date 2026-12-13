@@ -23,6 +23,7 @@ FICHEIROS = {
 FICHEIROS["/"] = FICHEIROS["/index.html"]
 for nome in (
     "README.md",
+    "documentacao/MANUAL.md",
     "ESTADO_PROJETO.md",
     "ETICA.md",
     "investigacao/METRICAS.md",

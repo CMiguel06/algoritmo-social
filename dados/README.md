@@ -1,6 +1,6 @@
 # Dados e modelos
 
-Os materiais são fictícios, originais do projeto e distribuídos sob a licença do repositório. A versão do conjunto é 0.1.0. Não há consentimentos, utilizadores reais nem dados obtidos de redes sociais. O motor identifica a amostra por SHA-256 do JSON normalizado, incluindo ligações e documentos.
+Os materiais são fictícios, originais do projeto e distribuídos sob a licença do repositório. Não há consentimentos, utilizadores reais nem dados obtidos de redes sociais. O motor identifica a amostra por SHA-256 do JSON normalizado, incluindo ligações e documentos.
 
 |Recurso|Finalidade|
 |---|---|
@@ -11,4 +11,4 @@ Os materiais são fictícios, originais do projeto e distribuídos sob a licenç
 
 Os rótulos são escolhas de construção, sem votação independente. A distribuição equilibrada não representa prevalência real. O léxico, as regras e os exemplos foram concebidos em conjunto. Os modelos de aprendizagem são ajustados de novo a cada experiência, sem manter artefactos binários nem carregar objetos serializados. O programa não prevê a identidade ou o comportamento futuro de uma pessoa.
 
-Para dados próprios, registe fora do repositório o responsável, a licença, a origem, as versões, o âmbito autorizado, o procedimento de minimização, as exclusões, o prazo de retenção e o resumo criptográfico. Não misture plataformas para inferir identidades.
+Para dados próprios, registe fora do repositório o responsável, a licença, a origem, o histórico de alterações, o âmbito autorizado, o procedimento de minimização, as exclusões, o prazo de retenção e o resumo criptográfico. Não misture plataformas para inferir identidades.

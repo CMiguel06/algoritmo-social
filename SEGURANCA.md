@@ -8,6 +8,10 @@ Por defeito, o servidor não grava textos nem corpos de pedidos. A última anál
 
 ## Auditoria
 
-A bateria cobre entradas malformadas, limites de volume, referências inválidas, controlo de origem, escape de texto, acesso a recursos, modelos desligados e vetores inválidos. Repetir com `python -m pip_audit --disable-pip --no-deps -r configuracoes/ambiente.txt`. A verificação consulta versões conhecidas. Não deteta falhas desconhecidas nem garante integridade dos pacotes. Falta fixar hashes e verificar sistematicamente dependências de desenvolvimento. Usar um ambiente virtual novo.
+A bateria cobre entradas malformadas, limites de volume, referências inválidas, controlo de origem, escape de texto, acesso a recursos, modelos desligados e vetores inválidos. Repetir com `python -m pip_audit --disable-pip --no-deps -r configuracoes/ambiente.txt`. A ferramenta consulta os registos de vulnerabilidades conhecidas. Não deteta falhas desconhecidas nem garante integridade dos pacotes. Falta fixar hashes e verificar sistematicamente dependências de desenvolvimento. Usar um ambiente virtual novo.
 
-Se surgir um incidente, parar o servidor, isolar as exportações e comunicar em privado ao responsável pelo repositório, sem divulgar dados pessoais, chaves ou amostras sensíveis. Ainda não existe canal público de comunicação de vulnerabilidades.
+## Comunicação de vulnerabilidades
+
+Se detetar uma vulnerabilidade, comunique-a em privado ao responsável pelo repositório. Indique o impacto e os passos para reproduzir o problema com dados fictícios. Não publique pormenores da falha, dados pessoais ou credenciais em discussões públicas.
+
+Em caso de incidente, pare o servidor e isole os ficheiros exportados.

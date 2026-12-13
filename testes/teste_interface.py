@@ -87,6 +87,7 @@ def test_navegacao(url, tmp_path):
         p.click("nav a[href='#documentacao']")
         for nome in [
             "README.md",
+            "documentacao/MANUAL.md",
             "ESTADO_PROJETO.md",
             "ETICA.md",
             "investigacao/METRICAS.md",

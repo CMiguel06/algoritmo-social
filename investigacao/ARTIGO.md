@@ -1,6 +1,6 @@
 # Abertura, homofilia e convergência numa rede artificial
 
-**Nota de investigação 01 · 13 de dezembro de 2026 · versão 0.1.0**
+**13 de dezembro de 2026**
 
 ## Resumo
 

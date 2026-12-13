@@ -7,7 +7,7 @@ name = "algoritmo-social"
 version = "0.1.0"
 description = "Laboratório de análise discursiva e simulação social"
 requires-python = ">=3.11"
-license = "Apache-2.0"
+license = "MIT"
 dependencies = ["networkx>=3.4,<4"]
 
 [project.optional-dependencies]

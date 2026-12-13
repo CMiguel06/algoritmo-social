@@ -1,12 +1,12 @@
 # Estado do Algoritmo Social
 
-**13 de dezembro de 2026 · versão 0.1.0 · implementação experimental local com cobertura parcial do caderno de encargos**
+**13 de dezembro de 2026**
 
-O repositório está preparado para distribuição local. Os programas, a API, a interface e as simulações executam processamento real. A validação científica externa continua em aberto. Não houve publicação remota nem recolha de dados reais.
+O projeto funciona localmente. Os programas, a API, a interface e as simulações executam processamento real. A validação científica externa continua em aberto. Os ensaios usam dados sintéticos.
 
 ## Instalação e execução
 
-O [manual](README.md) inclui os passos completos. Com Python 3.13 e as dependências disponíveis, use `iniciar.cmd` no Windows ou `python -m codigo.cli servir --abrir`. A demonstração estática abre em `aplicacao/index.html`. Instalação verificada num ambiente virtual limpo com `python -m pip install -c configuracoes/ambiente.txt -e ".[investigacao]"`. O comando instalado `algoritmo-social todos aplicacao/exemplo.json` produziu o relatório completo.
+O [manual](documentacao/MANUAL.md) inclui os passos completos. Com Python 3.13 e as dependências disponíveis, use `iniciar.cmd` no Windows ou `python -m codigo.cli servir --abrir`. A demonstração estática abre em `aplicacao/index.html`. Instalação verificada num ambiente virtual limpo com `python -m pip install -c configuracoes/ambiente.txt -e ".[investigacao]"`. O comando instalado `algoritmo-social todos aplicacao/exemplo.json` produziu o relatório completo.
 
 ## Cobertura
 
@@ -18,7 +18,7 @@ O [manual](README.md) inclui os passos completos. Com Python 3.13 e as dependên
 |Métricas|IRA, ISF, ICD, ITD, ICL, IPD, ICC, IPA, IDA e IED. Domínios, abstenção, ponderação, médias e sensibilidade documentados. Sem calibração externa.|
 |Simulação|Quatro dinâmicas de opinião, três de difusão e três topologias. Dez cenários, duas trajetórias comparáveis, controlos, configurações, exportação, grelha, repetições, estabilidade e intervalos.|
 |Investigação|Seis referências de classificação, divisão em blocos, matrizes, custos, execução repetível e relatório. Doze fichas científicas, bibliografia e artigo em Markdown e LaTeX.|
-|Distribuição|Git local, licença Apache 2.0, configuração de integração contínua, fluxo manual de Pages e Dockerfile de linha de comandos. Sem execução remota.|
+|Distribuição|Licença MIT, integração contínua no GitHub, publicação manual no GitHub Pages e Dockerfile de linha de comandos.|
 
 ## Auditoria de qualidade
 
@@ -26,7 +26,7 @@ O [manual](README.md) inclui os passos completos. Com Python 3.13 e as dependên
 - **19 testes Node.js aprovados** para os dez cenários, redes desligadas, estados extremos, reprodutibilidade, conservação da soma em Deffuant, difusão, intervalos e escala até 350 agentes.
 - **Um teste de percurso no Chrome aprovado**, com execução local e estática, teclado, tema, ecrã móvel, exportação, programas, comparação, sensibilidade, grelha e treino. O primeiro ensaio de ligação entre ambientes isolados falhou. O teste utiliza agora um servidor efémero no mesmo processo de ensaio.
 - **59 testes aprovados, zero falhas na bateria final**, executada por grupos. Ruff, compilação TypeScript estrita e Mypy em 16 ficheiros de produção sem erros. A análise Python admite dicionários de saída heterogéneos e ignora bibliotecas sem declarações de tipos. O teste de acessibilidade é parcial, sem certificação WCAG.
-- A instalação limpa passou em `pip check`. O pip-audit não encontrou vulnerabilidades conhecidas nas oito versões de execução fixadas, incluindo a dependência transitiva cloudpickle. Não se auditou a cadeia completa de ferramentas e imagens.
+- A instalação limpa passou em `pip check`. O pip-audit não encontrou vulnerabilidades conhecidas nas oito dependências de execução, incluindo a dependência transitiva cloudpickle. Não se auditou a cadeia completa de ferramentas e imagens.
 
 ## Resultados observados
 
@@ -40,13 +40,13 @@ Na classificação binária sintética de 36 frases, F1 positivo variou entre 0,
 - A inferência textual é lexical. A deteção agregada de automatização não devolve probabilidades calibradas. Não há modelos recorrentes, LSTM ou Transformer treinados pelo projeto. O adaptador de vetores locais é opcional, sem modelo instalado no ambiente verificado. O teste usou uma resposta controlada. Não houve geração aumentada por recuperação.
 - A aquisição externa limita-se à leitura offline de respostas autorizadas de YouTube e Bluesky. Não existem conectores ativos, autorizações de recolha ou consulta automática de fontes. A importação não garante anonimização completa.
 - Os grupos simulados são iniciais e fixos. A rede pode perder arestas, sem descoberta dinâmica de partições no simulador. A comparação gráfica mostra duas redes finais e as trajetórias, com intervalos disponíveis no laboratório de repetições. A transmissão usa uma narrativa por execução. Não há simulação validada de debates livres nem medição direta da verdade de argumentos. O histórico é de sessão, com persistência por exportação. Faltam execução em segundo plano e auditoria formal de acessibilidade.
-- Não se compilou o artigo LaTeX. O Docker Desktop não tinha o motor Linux disponível. A imagem não foi construída. A integração contínua e a publicação Pages não foram executadas. O Git não tem URL público, pelo que a interface não contém uma ligação inventada.
+- Não se compilou o artigo LaTeX. O Docker Desktop não tinha o motor Linux disponível. A imagem não foi construída. A publicação da demonstração no GitHub Pages é manual.
 - Sem corpus independente, anotação humana, ensaio interplataformas ou validação de construto. Não há alegação de originalidade científica, aplicabilidade preditiva ou conformidade jurídica. O [roteiro](ROTEIRO.md) identifica os trabalhos seguintes.
 
 ## Dependências, decisões e riscos
 
-Python com NetworkX, scikit-learn opcional para investigação, TypeScript compilado sem dependências gráficas em execução e Node.js para lotes. Os [ficheiros de versões](configuracoes/ambiente.txt) documentam o ambiente científico. As bibliotecas principais usam licenças permissivas BSD ou MIT. As distribuições binárias podem incluir componentes adicionais com termos próprios. Não se redistribuem bibliotecas ou pesos no arquivo. Os exemplos são originais e sintéticos.
+Python com NetworkX, scikit-learn opcional para investigação, TypeScript compilado sem dependências gráficas em execução e Node.js para lotes. Os [requisitos do ambiente](configuracoes/ambiente.txt) documentam o ambiente científico. As bibliotecas principais usam licenças permissivas BSD ou MIT. As distribuições binárias podem incluir componentes adicionais com termos próprios. Não se redistribuem bibliotecas ou pesos no arquivo. Os exemplos são originais e sintéticos.
 
 O [monólito modular](documentacao/ARQUITETURA.md) evita duplicação entre programas e o mesmo motor calcula a simulação na aplicação e nos ensaios. O servidor restringe-se à máquina local. Riscos remanescentes incluem dependência entre observações, enviesamento de vocabulário, confusão entre semelhança e concordância, exposição por excertos e saturação de recursos em configurações grandes. Rever [segurança](SEGURANCA.md) e [ética](ETICA.md) antes de qualquer utilização com dados externos.
 
-**Conclusão.** A versão permite experimentar e reproduzir os métodos de referência. Os testes estabelecem propriedades da implementação em condições delimitadas. A adequação a investigação empírica com pessoas ou dados reais continua por demonstrar.
+**Conclusão.** O laboratório permite experimentar e reproduzir os métodos de referência. Os testes estabelecem propriedades da implementação em condições delimitadas. A adequação a investigação empírica com pessoas ou dados reais continua por demonstrar.
