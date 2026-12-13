@@ -66,6 +66,7 @@ def test_navegacao(url, tmp_path):
         p.click("#executar")
         expect(p.locator("#res > div > details")).to_have_count(12)
         p.click("nav a[href='#comparar']")
+        expect(p.locator("h1")).to_have_text("Comparador de argumentos")
         p.fill("#texto", "A biblioteca abriu.\nA biblioteca não abriu.\n<script>alert(1)</script>")
         p.click("#executar")
         expect(p.locator("#res")).to_contain_text("possível contradição")
@@ -85,6 +86,12 @@ def test_navegacao(url, tmp_path):
         p.click("#ml")
         expect(p.locator("#estudo")).to_contain_text("Léxico", timeout=30000)
         p.click("nav a[href='#documentacao']")
+        expect(p.get_by_role("link", name="Manual", exact=True)).to_have_attribute(
+            "href", "/documentacao/MANUAL.md"
+        )
+        expect(p.get_by_role("link", name="GitHub", exact=True)).to_have_attribute(
+            "href", "https://github.com/CMiguel06/algoritmo-social"
+        )
         for nome in [
             "README.md",
             "documentacao/MANUAL.md",
@@ -123,6 +130,7 @@ def test_navegacao(url, tmp_path):
         expect(p.locator("#leitura")).to_contain_text("ironic")
         p.click("#alternar")
         p.click("nav a[href='#comparar']")
+        expect(p.locator("nav a[aria-current]")).to_have_attribute("href", "#comparar")
         expect(p.locator("#leitura tbody tr")).to_have_count(2)
         for area in [
             "inicio",
